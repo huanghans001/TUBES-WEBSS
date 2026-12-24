@@ -1,0 +1,79 @@
+:root {
+  /* Surface palette from DESIGN.md */
+  --color-obsidian: #0f1011;
+  --color-abyss: #090a0b;
+  --color-graphite: #2e2e2e;
+  --color-steel: #3f4041;
+  --color-silver: #cacaca;
+
+  /* Ink palette verified for WCAG AA/AAA */
+  --color-pure: #ffffff;
+  --color-cloud: #f5f5f7;
+  --color-ash: #9f9fa0;
+  --color-ash-bright: #c2c3c5;
+  --color-void: #000000;
+  --color-ink-silver: #1f2022;
+
+  /* Single brand accent derived from the Diamond packaging label */
+  --color-amber: #e0b04b;
+  --color-amber-soft: rgba(224, 176, 75, 0.14);
+  --color-amber-border: rgba(224, 176, 75, 0.45);
+
+  /* Semantic state colors */
+  --color-error: #ff8a80;
+  --color-error-bg: rgba(255, 138, 128, 0.12);
+  --color-success: #7ee0a8;
+  --color-success-bg: rgba(126, 224, 168, 0.12);
+
+  /* Structural borders */
+  --border-subtle: rgba(255, 255, 255, 0.14);
+  --border-control: #848588;
+  --border-silver: rgba(0, 0, 0, 0.22);
+
+  /* Three-voice typography system */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Fluid type scale */
+  --text-mono: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-body: 1rem;
+  --text-subhead: clamp(1.0625rem, 0.98rem + 0.35vw, 1.1875rem);
+  --text-heading-md: clamp(1.5rem, 1.25rem + 1.1vw, 2.125rem);
+  --text-heading-lg: clamp(1.875rem, 1.45rem + 1.8vw, 2.75rem);
+  --text-display: clamp(2.5rem, 1.65rem + 3.8vw, 5.25rem);
+
+  /* Radii from DESIGN.md */
+  --radius-control: 8px;
+  --radius-card: 16px;
+  --radius-feature: 30px;
+  --radius-pill: 9999px;
+
+  /* Spacing rhythm */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  --container-max: 1200px;
+  --container-pad: clamp(16px, 4vw, 40px);
+  --header-height: 64px;
+
+  /* Motion timing from DESIGN.md */
+  --ease-quick: 0.2s ease;
+  --ease-gallery: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+}
+
+@media (max-width: 639px) {
+  :root {
+    --header-height: 56px;
+  }
+}
